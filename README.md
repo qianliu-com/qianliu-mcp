@@ -62,13 +62,41 @@ pip install qianliu-mcp
 qianliu-mcp
 ```
 
-## HTTP OpenAPI 接入（百炼 / 元器 / 文心 / Dify / 扣子）
+## HTTP OpenAPI 接入（阿里云百炼 / Dify / 任意支持 OpenAPI 的平台）
 
 除 MCP 外，云端智能体平台可直接导入 OpenAPI 3.0.1 描述地址：
 
 ```text
 https://qianliu.com/api/v1/openapi.json
 ```
+
+## 真实返回示例
+
+在任意 MCP 客户端中调用 `find_alternatives(product="Notion", free_only=True, china_accessible_only=True)`，实时返回经内地机房实测与双模型交叉核验的替代品清单：
+
+```markdown
+### Notion 的替代品（共 18 个已核实，当前筛选命中 15 个）
+- 原产品状态：有免费版 · 要登录 · 平台：网页/iOS/Android/Windows/macOS · 国内可直接访问（2026-12-21 实测）
+
+- **飞书**（可完全替代，`feishu.cn`）— 档案
+  - 替代说明：文档、多维表格、知识库、日历和 AI 都在一个应用里，国内团队换过来协作更顺
+  - 事实与实测：有免费版 · 要登录 · 平台：网页/iOS/Android/macOS/Windows/Linux · 国内可直接访问（2026-12-26 实测）
+- **语雀**（可完全替代，`yuque.com`）— 档案
+  - 替代说明：阿里出品，文档、表格、画板齐全，中文界面和国内访问比 Notion 稳，但没有 Agent 和跨应用搜索。
+  - 事实与实测：有免费版 · 要登录 · 平台：网页/iOS/Android/Windows/macOS · 国内可直接访问（2026-12-24 实测）
+- **AFFiNE**（可完全替代，`affine.pro`）— 档案
+  - 替代说明：开源、本地优先可自托管，文档、白板和数据库视图一处搞定，数据自己掌控，但 AI 和集成生态较弱。
+  - 事实与实测：有免费版 · 可选登录 · 开源 · 平台：网页/Windows/macOS/Linux/iOS/Android · 国内可直接访问（2026-12-24 实测）
+
+完整对比表：https://qianliu.com/alternatives/0ujearz.html
+```
+
+## 相关资源
+
+- 主站：[千流 qianliu.com](https://qianliu.com)（找真官网、查替代品、每周实测连通性）
+- 装机清单：[新电脑纯净装机官方直达单](https://qianliu.com/new-pc.html)（核验真官网 + `winget` / `brew` 一键安装命令）
+- 官方扩展：[Edge / Chrome / Firefox 浏览器扩展](https://qianliu.com/extension.html)（网页打不开自动提示国内可用平替）
+- AI 说明文件：[llms.txt](https://qianliu.com/llms.txt)
 
 ## License
 
